@@ -1,4 +1,4 @@
--- Database: CICADA
+-- Simple SELECT & JOIN query
 
 DECLARE @Nombre as NVARCHAR(MAX) = 'Granados'
 DECLARE @TempTBL TABLE (ID int, Nombre NVARCHAR(MAX), Depto NVARCHAR(MAX), Puesto NVARCHAR(MAX))
